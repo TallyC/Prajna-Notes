@@ -178,6 +178,7 @@ function renderGallery(id, items) {
       artwork.append(button,transcript);
     } else {
       const description = fold("圖卡文字",transcript);
+      if (item.versionNote) description.append(element("p",item.versionNote,"version-note"));
       if (item.scriptureLink) description.append(scriptureCardLink(item.scriptureLink));
       artwork.append(button,description);
     }
@@ -218,6 +219,7 @@ function renderRelatedCards(cards) {
       openImage.type = "button";
       openImage.addEventListener("click",() => showImage(card));
       const details = fold("圖卡文字 · " + card.title,transcript,openImage);
+      if (card.versionNote) details.append(element("p",card.versionNote,"version-note"));
       if (card.scriptureLink) details.append(document.createTextNode("　"),scriptureCardLink(card.scriptureLink));
       details.dataset.relatedCard = card.path;
       if (index === 0) details.dataset.primaryCard = card.title;

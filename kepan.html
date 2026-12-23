@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="prajna-release" content="20261223140000000001">
+<meta name="prajna-release" content="20261223180000000001">
 <meta name="theme-color" content="#e8dcc0">
 <title>讀｜金剛經修行工具</title>
 <link rel="icon" href="./icons/prajna-192.png?v=3">
-<link rel="stylesheet" href="./style.css?v=45">
+<link rel="stylesheet" href="./style.css?v=48">
 <link rel="stylesheet" href="./giving.css">
 <script src="./reading-settings.js?v=13" defer></script>
 <script src="./site-update.js?v=8" defer></script>
@@ -19,10 +19,13 @@
 .kepan .k-node{background:var(--white);border:1px solid var(--line);border-radius:8px;margin:6px 0}
 .kepan .k-node summary{padding:10px 9px;overflow-wrap:anywhere}
 .kepan .k-content{padding:0 8px 8px}
-.kepan .k-chapter,.kepan .code{font-size:.78rem;color:var(--muted)}
+@media(max-width:600px){.kepan .k-node .k-node .k-node{border:0;border-left:2px solid var(--line);border-radius:0;background:transparent}.kepan .k-node .k-node .k-content{padding:0 0 6px 4px}}
+.kepan .k-chapter,.kepan .code{font-size:.9rem;color:var(--muted)}
+.kepan [tabindex="-1"]:focus{outline:none}
 .kepan .code{font-weight:400;white-space:nowrap}
 .kepan .k-chapter{margin:8px 0 2px;font-weight:700}
 .kepan .k-reading{margin:0 0 var(--reading-gap);line-height:var(--reading-line)}
+@media(max-width:600px){.kepan .k-diff{min-width:0!important;width:100%}.kepan .k-diff thead{display:none}.kepan .k-diff tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.kepan .k-diff,.kepan .k-diff tbody{display:block}.kepan .k-diff th{display:block;border:0;padding:2px 0;text-align:left}.kepan .k-diff th a{display:inline-flex;min-height:44px;align-items:center}.kepan .k-diff td{display:grid;grid-template-columns:4.2em 1fr;border:0;padding:2px 0;text-align:left;font-size:1rem}.kepan .k-diff td::before{content:attr(data-l);color:var(--muted);font-size:.85em}}
 .kepan .k-var{margin:-.4em 0 var(--reading-gap);padding-left:.8em;border-left:2px solid var(--line);font-size:max(.95rem,calc(var(--reading-size,1rem)*.82));font-family:var(--reading-family,inherit);line-height:1.6;color:var(--muted)}
 .kepan .chapter-actions{display:flex;flex-wrap:wrap;gap:4px 16px}
 .kepan .chapter-study{margin:0 0 12px;padding:4px 10px;border:1px solid var(--line);border-radius:8px}
@@ -33,13 +36,14 @@
 .kepan .chapter-sanskrit{white-space:pre-line;overflow-wrap:anywhere}
 .kepan footer{padding-top:10px}
 @media(max-width:420px){.kepan main{padding-inline:12px}.kepan .k-content{padding-inline:5px}}
-.kepan .k-locator{font-size:.78rem;color:var(--muted);margin:6px 0}
+.kepan .k-locator{font-size:.9rem;color:var(--muted);margin:6px 0}
 .kepan .k-table-wrap{overflow-x:auto}
 .kepan table{border-collapse:collapse;min-width:570px;width:100%;text-align:left;font-size:.9rem}
 .kepan th,.kepan td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
 .kepan td:last-child{white-space:nowrap}
 </style>
-<script src="./reading-notes.js?v=3" defer></script>
+<script src="./reading-notes.js?v=5" defer></script>
+<script src="./toolbar-autohide.js?v=2" defer></script>
 <script src="./reading-guides.js?v=6" defer></script>
 <script src="./document-viewer.js?v=1" defer></script>
 </head>
@@ -103,7 +107,7 @@
 </div></details>
 <details class="k-node" id="k-87"><summary>乙二 發起序</summary><div class="k-content"><p class="k-locator">大正藏對讀 · T08 No. 235 · 748c21–748c24</p>
 <p class="k-chapter" data-chapter="1">第 1 分 · 法會因由</p>
-<p class="reading k-reading">爾時，世尊，食時，著衣持鉢，入舍衛大城乞食。於其城中次第乞已，還至本處。飯食訖，收衣鉢。洗足已，敷座而坐。</p>
+<p class="reading k-reading">爾時，世尊食時，著衣持鉢，入舍衛大城乞食。於其城中次第乞已，還至本處。飯食訖，收衣鉢。洗足已，敷座而坐。</p>
 </div></details>
 </div></details>
 <details class="k-node" id="k-92" open><summary>甲二 正宗分 <span class="code">A-17</span></summary><div class="k-content">
@@ -176,7 +180,7 @@
 <details class="k-node" id="k-204"><summary>庚二 舉聲聞為證</summary><div class="k-content"><p class="k-locator">大正藏對讀 · T08 No. 235 · 749b26–749c15</p>
 <p class="k-chapter" data-chapter="9" id="chapter-9">第 9 分 · 一相無相</p>
 <p class="reading k-reading">須菩提！於意云何？須陀洹能作是念：我得須陀洹果不？」須菩提言：「不也，世尊！何以故？須陀洹名為入流，而無所入，不入色、聲、香、味、觸、法，是名須陀洹。」「須菩提！於意云何？斯陀含能作是念：我得斯陀含果不？」須菩提言：「不也，世尊！何以故？斯陀含名一往來，而實無往來，是名斯陀含。」「須菩提！於意云何？阿那含能作是念：我得阿那含果不？」須菩提言：「不也，世尊！何以故？阿那含名為不來，而實無來，是故名阿那含。」「須菩提！於意云何？阿羅漢能作是念：我得阿羅漢道不？」須菩提言：「不也，世尊！何以故？實無有法名阿羅漢。世尊！若阿羅漢作是念——我得阿羅漢道，即為著我、人、眾生、壽者。世尊！佛說我得無諍三昧人中最為第一，是第一離欲阿羅漢。我不作是念：我是離欲阿羅漢。世尊！我若作是念——我得阿羅漢道，世尊則不說須菩提是樂阿蘭那行者。以須菩提實無所行，而名須菩提是樂阿蘭那行。」</p>
-<p class="k-var">講記本作「而實無不來」。古德解為「以無兼不」（校勘記引智者疏、嘉祥義疏），大正藏亦作「無來」。</p>
+<p class="k-var">講記本作「而實無不來」。〈校勘記〉引智者疏、嘉祥義疏皆云「以無兼不」，又引慧註「說誰不來，故云而實無來」，足證本作「無來」（B07, p.738a06–07）；大正藏亦作「無來」。</p>
 </div></details>
 <details class="k-node" id="k-216"><summary>庚三 舉菩薩為證</summary><div class="k-content">
 <details class="k-node" id="k-218"><summary>辛一 正說</summary><div class="k-content">
@@ -288,7 +292,7 @@
 <details class="k-node" id="k-343"><summary>辛一 獨被大乘勝</summary><div class="k-content"><p class="k-locator">大正藏對讀 · T08 No. 235 · 750c12–750c20</p>
 <p class="k-chapter" data-chapter="15">第 15 分 · 持經功德</p>
 <p class="reading k-reading">須菩提！以要言之，是經有不可思議、不可稱量、無邊功德！如來為發大乘者說，為發最上乘者說。若有人能受持、讀誦、廣為人說，如來悉知是人、悉見是人，皆成就不可量、不可稱、無有邊、不可思議功德。如是人等，則為荷擔如來阿耨多羅三藐三菩提。何以故？須菩提！若樂小法者，著我見、人見、眾生見、壽者見，則於此經不能聽受、讀誦、為人解說。</p>
-<p class="k-var">講記本作「皆得成就」（唐柳公權書以外各本，含大正藏，皆有「得」字）。江味農居士以為此處是當下成就、荷擔如來，加「得」字便成將來才得，故云「妄加一得字，顯違經旨」（講義 B07 p.544a13–14）。</p>
+<p class="k-var">講記本作「皆得成就」（唐柳公權書以外各本，含大正藏，皆有「得」字）。江味農居士以為下文「則為荷擔」的「則為」是「便是」之意，指當下已成就；加「得」字便成將來才得，與經意不合（《講義》B07, p.540a13–15、544a12–14）。</p>
 </div></details>
 <details class="k-node" id="k-352"><summary>辛二 世間所尊勝</summary><div class="k-content"><p class="k-locator">大正藏對讀 · T08 No. 235 · 750c20–750c23</p>
 <p class="k-chapter" data-chapter="15">第 15 分 · 持經功德</p>
@@ -323,7 +327,7 @@
 <details class="k-node" id="k-385"><summary>己一 真發菩提心</summary><div class="k-content"><p class="k-locator">大正藏對讀 · T08 No. 235 · 751a10–751a16</p>
 <p class="k-chapter" data-chapter="17">第 17 分 · 究竟無我</p>
 <p class="reading k-reading">佛告須菩提：「善男子善女人發阿耨多羅三藐三菩提者，當生如是心：我應滅度一切眾生，滅度一切眾生已，而無有一眾生實滅度者。何以故？若菩薩有我相、人相、眾生相、壽者相，則非菩薩。所以者何？須菩提！實無有法發阿耨多羅三藐三菩提者。</p>
-<p class="k-var">講記本兩處「菩提」下有「心」字。江味農居士：「唐人寫經無心字，應從之」，「原本不用心字，以示泯相之意」（講義 B07 p.571a01–02）。講記本「若菩薩」上另有「須菩提」三字。</p>
+<p class="k-var">講記本兩處「菩提」下有「心」字。江味農居士：「唐人寫經無心字，應從之」，「原本不用心字，以示泯相之意」（《講義》B07, p.571a01–02）。講記本「若菩薩」上另有「須菩提」三字。</p>
 </div></details>
 <details class="k-node" id="k-390"><summary>己二 分證菩提果</summary><div class="k-content"><p class="k-locator">大正藏對讀 · T08 No. 235 · 751a16–751b03</p>
 <p class="k-chapter" data-chapter="17">第 17 分 · 究竟無我</p>
@@ -339,7 +343,7 @@
 <details class="k-node" id="k-408"><summary>己二 成熟眾生</summary><div class="k-content"><p class="k-locator">大正藏對讀 · T08 No. 235 · 751b05–751b09</p>
 <p class="k-chapter" data-chapter="17">第 17 分 · 究竟無我</p>
 <p class="reading k-reading">「須菩提！菩薩亦如是，若作是言——我當滅度無量眾生，則不名菩薩。何以故？須菩提！無有法名為菩薩。是故佛說：一切法無我、無人、無眾生、無壽者。</p>
-<p class="k-var">講記本作「實無有法名為菩薩」。長水記云「非謂別有一法」，足證本無「實」字（校勘記）。</p>
+<p class="k-var">講記本作「實無有法名為菩薩」。〈校勘記〉引長水記「非謂別有一法」，以證本無「實」字（B07, p.739a13–14）；大正藏有「實」字。</p>
 </div></details>
 <details class="k-node" id="k-413"><summary>己三 莊嚴佛土</summary><div class="k-content"><p class="k-locator">大正藏對讀 · T08 No. 235 · 751b09–751b12</p>
 <p class="k-chapter" data-chapter="17">第 17 分 · 究竟無我</p>
@@ -361,7 +365,7 @@
 <details class="k-node" id="k-440"><summary>辛三 身相具足</summary><div class="k-content"><p class="k-locator">大正藏對讀 · T08 No. 235 · 751c05–751c11</p>
 <p class="k-chapter" data-chapter="20" id="chapter-20">第 20 分 · 離色離相</p>
 <p class="reading k-reading">須菩提！於意云何？佛可以具足色身見不？」「不也，世尊！如來不應以色身見。何以故？如來說具足色身，即非具足色身，是名具足色身。」「須菩提！於意云何？如來可以具足諸相見不？」「不也，世尊！如來不應以具足諸相見。何以故？如來說諸相具足，即非具足，是名諸相具足。」</p>
-<p class="k-var">講記本作「不應以具足色身見」。</p>
+<p class="k-var">講記本作「不應以具足色身見」。江味農居士：唐人寫經無「具足」字，可省也（《講義》B07, p.623a12）。</p>
 </div></details>
 <details class="k-node" id="k-448"><summary>辛四 法音遍滿</summary><div class="k-content"><p class="k-locator">大正藏對讀 · T08 No. 235 · 751c11–751c15</p>
 <p class="k-chapter" data-chapter="21" id="chapter-21">第 21 分 · 非說所說</p>
@@ -383,14 +387,14 @@
 <details class="k-node" id="k-466"><summary>庚二 校德</summary><div class="k-content"><p class="k-locator">大正藏對讀 · T08 No. 235 · 751c29–752a04</p>
 <p class="k-chapter" data-chapter="24" id="chapter-24">第 24 分 · 福智無比</p>
 <p class="reading k-reading">須菩提！若三千大千世界中所有諸須彌山王，如是等七寶聚，有人持用布施。若人以此《般若波羅蜜經》乃至四句偈等，受持，為他人說，於前福德百分不及一，百千萬億分乃至算數譬喻所不能及。</p>
-<p class="k-var">講記本作「受持、讀誦，為他人說」。</p>
+<p class="k-var">講記本作「受持、讀誦，為他人說」。江味農居士：原本無「讀誦」二字，攝在「受持」之內（《講義》B07, p.650a13）。</p>
 </div></details>
 </div></details>
 <details class="k-node" id="k-472"><summary>己二 示現化身事業</summary><div class="k-content">
 <details class="k-node" id="k-473"><summary>庚一 化凡夫眾</summary><div class="k-content"><p class="k-locator">大正藏對讀 · T08 No. 235 · 752a05–752a10</p>
 <p class="k-chapter" data-chapter="25" id="chapter-25">第 25 分 · 化無所化</p>
 <p class="reading k-reading">須菩提！於意云何？汝等勿謂如來作是念：我當度眾生。須菩提！莫作是念！何以故？實無有眾生如來度者。若有眾生如來度者，如來則有我、人、眾生、壽者。須菩提！如來說有我者，則非有我，而凡夫之人以為有我。須菩提！凡夫者，如來說則非凡夫。</p>
-<p class="k-var">講記本作「即非凡夫」。今日流通本此句下另有「是名凡夫」，柳書等古本皆無（校勘記）。</p>
+<p class="k-var">講記本作「即非凡夫」。今日流通本此句下另有「是名凡夫」，柳書等古本皆無（〈校勘記〉B07, p.740a05–06）。</p>
 </div></details>
 <details class="k-node" id="k-481"><summary>庚二 現化身相</summary><div class="k-content">
 <details class="k-node" id="k-483"><summary>辛一 相好</summary><div class="k-content">
@@ -399,7 +403,7 @@
 <p class="reading k-reading">須菩提！於意云何？可以三十二相觀如來不？」須菩提言：「如是！如是！以三十二相觀如來。」佛言：「須菩提！若以三十二相觀如來者，轉輪聖王則是如來。」須菩提白佛言：「世尊！如我解佛所說義，不應以三十二相觀如來。」爾時，世尊而說偈言：「若以色見我，以音聲求我，是人行邪道，不能見如來。」</p>
 <p class="k-chapter" data-chapter="27" id="chapter-27">第 27 分 · 無斷無滅</p>
 <p class="reading k-reading">「須菩提！汝若作是念：如來不以具足相故得阿耨多羅三藐三菩提。須菩提！莫作是念：如來不以具足相故得阿耨多羅三藐三菩提！須菩提！汝若作是念，發阿耨多羅三藐三菩提者，說諸法斷滅。莫作是念！何以故？發阿耨多羅三藐三菩提者，於法不說斷滅相。</p>
-<p class="k-var">講記本兩處「菩提」下有「心」字。江味農居士：「此中菩提字下，萬不能著一心字」（講義 B07 p.669a01）。</p>
+<p class="k-var">講記本兩處「菩提」下有「心」字。江味農居士：此科正明「莫作是念」，動念便有分別執著，故此處「菩提」下不著「心」字（《講義》B07, p.667a07、668a16–669a01）。</p>
 </div></details>
 <details class="k-node" id="k-489"><summary>壬二 校德</summary><div class="k-content"><p class="k-locator">大正藏對讀 · T08 No. 235 · 752a25–752b02</p>
 <p class="k-chapter" data-chapter="28" id="chapter-28">第 28 分 · 不受不貪</p>
@@ -449,7 +453,7 @@
 <details class="k-node" id="k-523"><summary>戊二 應如是受持誦說</summary><div class="k-content"><p class="k-locator">大正藏對讀 · T08 No. 235 · 752b23–752b27</p>
 <p class="k-chapter" data-chapter="32" id="chapter-32">第 32 分 · 應化非真</p>
 <p class="reading k-reading">須菩提！若有人以滿無量阿僧祇世界七寶持用布施，若有善男子善女人發菩薩心者，持於此經，乃至四句偈等，受持、讀誦，為人演說，其福勝彼。云何為人演說，不取於相，如如不動。</p>
-<p class="k-var">講記本作「發菩提心者」。長水記云「發菩薩心者，揀餘人也」，大正藏亦作「菩薩」（校勘記）。</p>
+<p class="k-var">講記本作「發菩提心者」。〈校勘記〉引長水記「發菩薩心者，揀餘人也」（B07, p.740a14–15）；大正藏亦作「菩薩」。</p>
 </div></details>
 </div></details>
 <details class="k-node" id="k-527"><summary>丁二 結示正觀</summary><div class="k-content"><p class="k-locator">大正藏對讀 · T08 No. 235 · 752b27–752b29</p>
@@ -467,8 +471,9 @@
 
   <section aria-labelledby="k-audit-title" id="k-audit">
     <h2 id="k-audit-title">經文校對</h2>
-    <p>本站經文採用江味農居士校正本：CBETA《大藏經補編》第 7 冊 No. 23，江味農《金剛般若波羅蜜經講義》（1944 年普慧大藏經刊行會排印）中隨文所錄的經文。誦卡用的是同一個本子。用字依 CBETA 數位版江本：鉢、恆、濕、闇、繞（教育部標準字作缽、溼，讀音相同）。</p>
-    <p>江本依燉煌唐人寫經校正，以柳公權書（長慶四年）為首。本站原用的經文是印順導師《般若經講記》所引經文（科判與導讀仍依《講記》），與江本不同的 26 處，多屬南唐石刻以後通行本的讀法，江本卷末〈校勘記〉都有說明；本頁在該段下方以小字標出「講記本」寫法。今日常見流通本另有多處不同（如多「是名般若波羅蜜」「是名凡夫」，「則」多作「即」，「應云何住」作「云何應住」），本頁未逐一標出。</p>
+    <p>本站經文採用江味農居士校正本：CBETA《大藏經補編》第 7 冊 No. 23，江味農《金剛般若波羅蜜經講義》（補編據 1944 年普慧大藏經刊行會刊本）中隨文所錄的經文。誦卡用的是同一個本子。用字依 CBETA 數位版江本：鉢、恆、濕、闇、繞（教育部標準字作缽、溼，讀音相同）。</p>
+    <p>江本依燉煌唐人寫經校正，以柳公權書（長慶四年）為首。本頁科判與導讀依印順導師《般若經講記》；《講記》所引經文與江本不同的 26 處，多屬南唐石刻以後通行本的讀法，江本卷末〈校勘記〉都有說明；本頁在該段下方以小字標出「講記本」寫法。今日常見流通本另有多處不同（如多「是名般若波羅蜜」「是名凡夫」，「則」多作「即」，「應云何住」作「云何應住」），本頁未逐一標出。</p>
+    <p>江味農居士對其中幾處說「可省也」（如第 17 分「須菩提」三字、第 18 分「沙」字、第 20 分「具足」二字，《講義》B07, p.572a07、610a01、623a12），並說「則與即本可通用」（p.338a14）；但對「得」字、「心」字等處明言不應加，見各段小註。流通本為歷代大眾所誦持，依之讀誦並無不如法；本頁小註只供對照。</p>
     <p>末句「長老須菩提」：補編數位本經文作「長者」，講義緊接的解說作「長老為當機眾」，本站依講義作「長老」。科判節點下方的大正藏行號仍可用來回查 CBETA T0235；大正藏文字與江本本來就有出入。</p>
     <ul class="refs">
       <li><a href="./diamond-sutra-outline.pdf">上傳的科判原圖</a></li>
@@ -485,10 +490,9 @@
     </details>
     <details class="appendix">
       <summary>查看江本與講記本的 26 處差異</summary>
-      <p>左欄是本站經文（江本），中欄是《講記》引文的寫法，右欄是江味農《講義》卷末〈校勘記〉的位置：《大藏經補編》第 7 冊的頁、欄、行，可在 CBETA B07n0023 查到。</p>
+      <p>「江本」是本站經文，「講記本」是《講記》引文的寫法，「校勘記」是江味農《講義》卷末〈校勘記〉的位置：《大藏經補編》第 7 冊的頁、欄、行，可在 CBETA B07n0023 查到。</p>
       <div class="k-table-wrap" tabindex="0" role="region" aria-label="江本與講記本差異表">
-        <table><thead><tr><th scope="col">分次</th><th scope="col">江本</th><th scope="col">講記本</th><th scope="col">校勘記</th></tr></thead>
-        <tbody><tr><th scope="row"><a href="#chapter-9">第 9 分</a></th><td>而實無來</td><td>而實無不來</td><td>0738a06</td></tr><tr><th scope="row"><a href="#chapter-10">第 10 分</a></th><td>有所得不？世尊</td><td>有所得不？不也，世尊</td><td>0738a08</td></tr><tr><th scope="row"><a href="#chapter-13">第 13 分</a></th><td>不也，世尊。何以故</td><td>不也，世尊！不可以三十二相得見如來。何以故</td><td>0738a13</td></tr><tr><th scope="row"><a href="#chapter-15">第 15 分</a></th><td>皆成就</td><td>皆得成就</td><td>0739a05</td></tr><tr><th scope="row"><a href="#chapter-17">第 17 分</a></th><td>發阿耨多羅三藐三菩提者，當生如是心</td><td>……菩提心者</td><td>0739a08</td></tr><tr><th scope="row"><a href="#chapter-17">第 17 分</a></th><td>何以故？若菩薩</td><td>何以故？須菩提！若菩薩</td><td>0739a10</td></tr><tr><th scope="row"><a href="#chapter-17">第 17 分</a></th><td>實無有法發……菩提者</td><td>……菩提心者</td><td>0739a10</td></tr><tr><th scope="row"><a href="#chapter-17">第 17 分</a></th><td>若有法如來得……菩提，然燈佛</td><td>……菩提者，然燈佛</td><td>0739a11</td></tr><tr><th scope="row"><a href="#chapter-17">第 17 分</a></th><td>無有法名為菩薩</td><td>實無有法名為菩薩</td><td>0739a13</td></tr><tr><th scope="row"><a href="#chapter-18">第 18 分</a></th><td>恆河中所有沙</td><td>如恆河中所有沙</td><td>0739a14</td></tr><tr><th scope="row"><a href="#chapter-18">第 18 分</a></th><td>有如是等恆河</td><td>有如是沙等恆河</td><td>0739a14</td></tr><tr><th scope="row"><a href="#chapter-20">第 20 分</a></th><td>不應以色身見</td><td>不應以具足色身見</td><td>0739a16</td></tr><tr><th scope="row"><a href="#chapter-22">第 22 分</a></th><td>為無所得耶？如是如是</td><td>為無所得耶？佛言：如是如是</td><td>0740a02</td></tr><tr><th scope="row"><a href="#chapter-23">第 23 分</a></th><td>如來說非善法</td><td>如來說即非善法</td><td>0740a03</td></tr><tr><th scope="row"><a href="#chapter-24">第 24 分</a></th><td>受持，為他人說</td><td>受持、讀誦，為他人說</td><td>0740a04</td></tr><tr><th scope="row"><a href="#chapter-25">第 25 分</a></th><td>則非凡夫</td><td>即非凡夫</td><td>0740a05</td></tr><tr><th scope="row"><a href="#chapter-27">第 27 分</a></th><td>汝若作是念，發……菩提者</td><td>……菩提心者</td><td>0740a06</td></tr><tr><th scope="row"><a href="#chapter-27">第 27 分</a></th><td>發……菩提者，於法不說斷滅相</td><td>……菩提心者</td><td>0740a07</td></tr><tr><th scope="row"><a href="#chapter-28">第 28 分</a></th><td>七寶布施</td><td>七寶持用布施</td><td>0740a08</td></tr><tr><th scope="row"><a href="#chapter-28">第 28 分</a></th><td>所得功德。須菩提</td><td>所得功德。何以故？須菩提</td><td>0740a08</td></tr><tr><th scope="row"><a href="#chapter-30">第 30 分</a></th><td>寧為多不？甚多</td><td>寧為多不？須菩提言：甚多</td><td>0740a10</td></tr><tr><th scope="row"><a href="#chapter-30">第 30 分</a></th><td>則非微塵眾</td><td>即非微塵眾</td><td>0740a11</td></tr><tr><th scope="row"><a href="#chapter-30">第 30 分</a></th><td>則非世界</td><td>即非世界</td><td>0740a11</td></tr><tr><th scope="row"><a href="#chapter-30">第 30 分</a></th><td>若世界實有</td><td>若世界實有者</td><td>0740a11</td></tr><tr><th scope="row"><a href="#chapter-31">第 31 分</a></th><td>是人解我所說義不？世尊</td><td>……義不？不也，世尊</td><td>0740a13</td></tr><tr><th scope="row"><a href="#chapter-32">第 32 分</a></th><td>發菩薩心者</td><td>發菩提心者</td><td>0740a14</td></tr></tbody></table>
+        <table class="k-diff"><thead><tr><th scope="col">分次</th><th scope="col">江本</th><th scope="col">講記本</th><th scope="col">校勘記</th></tr></thead><tbody><tr><th scope="row"><a href="#k-204">第 9 分</a></th><td data-l="江本">而實無來</td><td data-l="講記本">而實無不來</td><td data-l="校勘記">0738a06</td></tr><tr><th scope="row"><a href="#k-219">第 10 分</a></th><td data-l="江本">有所得不？世尊</td><td data-l="講記本">有所得不？不也，世尊</td><td data-l="校勘記">0738a08</td></tr><tr><th scope="row"><a href="#k-277">第 13 分</a></th><td data-l="江本">不也，世尊！何以故？</td><td data-l="講記本">不也，世尊！不可以三十二相得見如來。何以故？</td><td data-l="校勘記">0738a13</td></tr><tr><th scope="row"><a href="#k-343">第 15 分</a></th><td data-l="江本">皆成就</td><td data-l="講記本">皆得成就</td><td data-l="校勘記">0739a05</td></tr><tr><th scope="row"><a href="#k-385">第 17 分</a></th><td data-l="江本">發阿耨多羅三藐三菩提者，當生如是心</td><td data-l="講記本">……菩提心者</td><td data-l="校勘記">0739a08</td></tr><tr><th scope="row"><a href="#k-385">第 17 分</a></th><td data-l="江本">何以故？若菩薩</td><td data-l="講記本">何以故？須菩提！若菩薩</td><td data-l="校勘記">0739a10</td></tr><tr><th scope="row"><a href="#k-385">第 17 分</a></th><td data-l="江本">實無有法發……菩提者</td><td data-l="講記本">……菩提心者</td><td data-l="校勘記">0739a10</td></tr><tr><th scope="row"><a href="#k-390">第 17 分</a></th><td data-l="江本">若有法如來得……菩提，然燈佛</td><td data-l="講記本">……菩提者，然燈佛</td><td data-l="校勘記">0739a11</td></tr><tr><th scope="row"><a href="#k-408">第 17 分</a></th><td data-l="江本">無有法名為菩薩</td><td data-l="講記本">實無有法名為菩薩</td><td data-l="校勘記">0739a13</td></tr><tr><th scope="row"><a href="#k-426">第 18 分</a></th><td data-l="江本">恆河中所有沙</td><td data-l="講記本">如恆河中所有沙</td><td data-l="校勘記">0739a14</td></tr><tr><th scope="row"><a href="#k-426">第 18 分</a></th><td data-l="江本">有如是等恆河</td><td data-l="講記本">有如是沙等恆河</td><td data-l="校勘記">0739a14</td></tr><tr><th scope="row"><a href="#k-440">第 20 分</a></th><td data-l="江本">不應以色身見</td><td data-l="講記本">不應以具足色身見</td><td data-l="校勘記">0739a16</td></tr><tr><th scope="row"><a href="#k-461">第 22 分</a></th><td data-l="江本">為無所得耶？如是如是</td><td data-l="講記本">為無所得耶？佛言：如是如是</td><td data-l="校勘記">0740a02</td></tr><tr><th scope="row"><a href="#k-461">第 23 分</a></th><td data-l="江本">如來說非善法</td><td data-l="講記本">如來說即非善法</td><td data-l="校勘記">0740a03</td></tr><tr><th scope="row"><a href="#k-466">第 24 分</a></th><td data-l="江本">受持，為他人說</td><td data-l="講記本">受持、讀誦，為他人說</td><td data-l="校勘記">0740a04</td></tr><tr><th scope="row"><a href="#k-473">第 25 分</a></th><td data-l="江本">則非凡夫</td><td data-l="講記本">即非凡夫</td><td data-l="校勘記">0740a05</td></tr><tr><th scope="row"><a href="#k-484">第 27 分</a></th><td data-l="江本">汝若作是念，發……菩提者</td><td data-l="講記本">……菩提心者</td><td data-l="校勘記">0740a06</td></tr><tr><th scope="row"><a href="#k-484">第 27 分</a></th><td data-l="江本">發……菩提者，於法不說斷滅相</td><td data-l="講記本">……菩提心者</td><td data-l="校勘記">0740a07</td></tr><tr><th scope="row"><a href="#k-489">第 28 分</a></th><td data-l="江本">七寶布施</td><td data-l="講記本">七寶持用布施</td><td data-l="校勘記">0740a08</td></tr><tr><th scope="row"><a href="#k-489">第 28 分</a></th><td data-l="江本">所得功德。須菩提</td><td data-l="講記本">所得功德。何以故？須菩提</td><td data-l="校勘記">0740a08</td></tr><tr><th scope="row"><a href="#k-501">第 30 分</a></th><td data-l="江本">寧為多不？甚多</td><td data-l="講記本">寧為多不？須菩提言：甚多</td><td data-l="校勘記">0740a10</td></tr><tr><th scope="row"><a href="#k-501">第 30 分</a></th><td data-l="江本">則非微塵眾</td><td data-l="講記本">即非微塵眾</td><td data-l="校勘記">0740a11</td></tr><tr><th scope="row"><a href="#k-505">第 30 分</a></th><td data-l="江本">則非世界</td><td data-l="講記本">即非世界</td><td data-l="校勘記">0740a11</td></tr><tr><th scope="row"><a href="#k-505">第 30 分</a></th><td data-l="江本">若世界實有</td><td data-l="講記本">若世界實有者</td><td data-l="校勘記">0740a11</td></tr><tr><th scope="row"><a href="#k-510">第 31 分</a></th><td data-l="江本">是人解我所說義不？世尊</td><td data-l="講記本">……義不？不也，世尊</td><td data-l="校勘記">0740a13</td></tr><tr><th scope="row"><a href="#k-523">第 32 分</a></th><td data-l="江本">發菩薩心者</td><td data-l="講記本">發菩提心者</td><td data-l="校勘記">0740a14</td></tr></tbody></table>
       </div>
     </details>
   </section>
@@ -602,10 +606,11 @@ document.addEventListener("DOMContentLoaded",() => {
       if (study) study.open = true;
       try { localStorage.setItem("prajna-last-chapter",chapter); } catch {}
     } else {
-      chapterSelect.value = "";
+      const owner = target.querySelector("[data-chapter]");
+      chapterSelect.value = owner ? "chapter-" + owner.dataset.chapter : "";
       }
     const focusTarget = target instanceof HTMLDetailsElement ? target.querySelector("summary") : target;
-    if (focusTarget !== target || !focusTarget.hasAttribute("tabindex")) focusTarget.tabIndex = -1;
+    if (!focusTarget.matches("summary,a,button,[tabindex]")) focusTarget.tabIndex = -1;
     focusTarget.focus({ preventScroll: true });
     target.scrollIntoView();
   }
