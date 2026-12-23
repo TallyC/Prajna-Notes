@@ -2,7 +2,7 @@
 // 網路優先：有網路時一律抓最新版，離線時才用上次存下的內容。
 // release.json（新版偵測）不經過這裡，維持原本的更新機制。
 // 每個路徑只留一份（存入時去掉 ?v= 等參數）；漫畫、圖卡、桌布與 PDF 不存，避免佔用手機空間。
-const CACHE = "prajna-offline-v1";
+const CACHE = "prajna-offline-v2";
 const CORE = ["./","index.html","contents.html","kepan.html","recitation.html","giving.html","journal.html","guide.html","references.html",
   "lecture.html","collection.html","comics.html","artwork.html","wallpapers.html",
   "style.css","recitation.css","giving.css","app.js","site-update.js","legacy-links.js","reading-settings.js","reading-guides.js","reading-notes.js",
